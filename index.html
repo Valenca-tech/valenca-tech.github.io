@@ -63,7 +63,7 @@ dl.f dt{color:#646b87}dl.f dd{margin:0;color:var(--tinta);font-weight:500;text-a
 <header class="topo"><div class="w">
   <a class="logo" href="#inicio" aria-label="VALENÇA, início"><img src="img/simbolo.png" alt="" width="242" height="300"><span><b>VALENÇA</b><span>Consultoria e Projetos</span></span></a>
   <button id="mn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav"><a href="#projetos">Projetos</a><a href="#entrega">Como é entregue</a><a href="#empresas">Para empresas</a><a href="#quem">Quem faz</a></nav>
+  <nav id="nav"><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#entrega">Como é entregue</a><a href="#empresas">Para empresas</a><a href="#quem">Quem faz</a></nav>
   <a class="bt" href="#contato">Orçamento</a>
 </div></header>
 
@@ -101,16 +101,39 @@ dl.f dt{color:#646b87}dl.f dd{margin:0;color:var(--tinta);font-weight:500;text-a
 </section>
 
 <style>
-.serv{padding-block:clamp(56px,7vw,104px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,6vw,112px)}
-.serv h2{font-size:clamp(24px,2.2vw,32px);letter-spacing:-.025em;margin-bottom:14px}
-.serv p{font-size:clamp(18px,1.55vw,23px);line-height:1.55;max-width:none}
-@media(max-width:760px){.serv{grid-template-columns:minmax(0,1fr)}}
+.mn2{list-style:none;margin:clamp(20px,3vw,40px) 0 0;padding:0;border-top:1px solid var(--tinta)}
+.mn2 a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 28px;gap:20px;align-items:center;min-height:clamp(68px,7vw,96px);padding:12px 0;border-bottom:1px solid var(--linha);text-decoration:none}
+.mn2 b{font-weight:600;color:var(--tinta);font-size:clamp(24px,2.9vw,42px);letter-spacing:-.03em;line-height:1.1}
+.mn2 svg{width:28px;fill:none;stroke:var(--roxo);stroke-width:2;transition:transform .25s}
+.mn2 a:hover b{color:var(--roxo)}.mn2 a:hover svg{transform:rotate(90deg)}
+#servicos{padding-block:clamp(56px,8vw,120px) 0}#servicos h2,#projetos h2,#empresas h2,#quem h2,#duvidas h2{font-size:clamp(34px,4.6vw,68px)}
+.gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(12px,2vw,28px);margin-top:clamp(20px,3vw,44px)}
+.gr a{text-decoration:none;display:block}.gr figure{margin:0;overflow:hidden;background:#f1effa;aspect-ratio:4/3}
+.gr img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.gr a:hover img{transform:scale(1.035)}
+.gr b{display:flex;justify-content:space-between;gap:10px;align-items:start;margin-top:12px;font-weight:500;color:var(--tinta);font-size:clamp(17px,1.5vw,22px);line-height:1.25;letter-spacing:-.015em}
+.gr b svg{flex:none;width:22px;margin-top:2px;fill:none;stroke:var(--roxo);stroke-width:2}.gr a:hover b{color:var(--roxo)}
+.gr.d2{grid-template-columns:repeat(2,minmax(0,1fr))}.gr.d2 figure{aspect-ratio:16/10}.gr.d2 img{object-position:0 0}
+@media(max-width:760px){.mn2 a{grid-template-columns:minmax(0,1fr) 26px;min-height:66px}.mn2 span{display:none}.gr{grid-template-columns:repeat(2,minmax(0,1fr))}.gr b{font-size:16px;gap:4px}.gr b svg{width:19px}}
+html:has(dialog[open]){overflow:hidden}
+.jn{--g:clamp(18px,3vw,44px);width:min(1180px,94vw);max-width:none;height:fit-content;max-height:92dvh;border:0;padding:0;background:#fff;color:var(--texto);overflow:auto;overscroll-behavior:contain;border-radius:4px}
+.jn::backdrop,#dg::backdrop{background:#141b33c7}
+.jn[open]{animation:sobe .32s cubic-bezier(.2,.8,.2,1)}@keyframes sobe{from{transform:translateY(36px);opacity:0}}
+.bj{position:sticky;top:0;z-index:6;background:#fff;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px var(--g);min-height:60px;border-bottom:1px solid var(--linha)}
+.bj span{font-weight:500;color:var(--tinta);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bj button{flex:none;min-height:44px;padding:0 18px;border:1px solid var(--tinta);border-radius:3px;background:#fff;color:var(--tinta);font-weight:500}.bj button:hover{background:var(--tinta);color:#fff}
+.cj{padding-block:clamp(22px,3vw,40px) clamp(28px,3vw,44px)}.cj .pj{padding-top:0}.cj .em{margin-top:0}.cj .em>div:not(.gd){position:static}.cj .em h3{font-size:clamp(25px,2.2vw,31px)}.cj .mais figure{top:84px}
+.cj .p2{display:flex;flex-direction:column}.cj .p2 .fx img{width:min(860px,82vw)}
+.cj .p1{grid-template-columns:minmax(0,3fr) minmax(0,7fr)}
+.fimj{max-width:none;padding-top:clamp(26px,3vw,40px)}
+.sv h3{font-size:clamp(32px,4vw,54px)}.sv h4{margin:28px 0 0;font-weight:500;font-size:17px;color:#646b87}.sv .ab1{margin-top:14px;font-size:clamp(18px,1.6vw,22px);color:var(--tinta)}
+.sv ul{list-style:none;padding:0;margin:8px 0 0;border-top:1px solid var(--tinta)}.sv li{padding:12px 0;border-bottom:1px solid var(--linha)}.sv li b{font-weight:500;color:var(--tinta)}
+.exs{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:10px}
+#construir,#reformar,#regularizar,#orcar,#empresa{width:min(720px,94vw)}
+.sm{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(22px,3vw,48px);align-items:center}.sm img{width:100%}.sm p{margin-top:14px}.sm dl{margin-top:22px!important}.mao.sm{margin-top:0}
+@media(max-width:940px){.cj .p1{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.jn,#construir,#reformar,#regularizar,#orcar,#empresa{width:100vw;max-height:94dvh;margin:auto 0 0;border-radius:10px 10px 0 0}.sm{grid-template-columns:minmax(0,1fr)}.fimj .bt{width:100%;justify-content:center}.cj .mais figure{position:sticky;top:60px;z-index:4;background:#fff;padding-bottom:10px}.cj .mais figure img{aspect-ratio:16/10}.cj .p1 video{max-width:300px}}
 </style>
-<section class="w serv" aria-label="O que a VALENÇA faz">
-  <div><h2>Para a sua obra</h2><p>Projeto arquitetônico, estrutural, elétrico, hidrossanitário e SPDA. Reforma, legalização na Prefeitura, imagens 3D, orçamento, quantitativo de materiais e cronograma.</p></div>
-  <div><h2>Para a sua empresa</h2><p>Proposta comercial, contratos, processos e organização de documentos. Identidade visual, sites, portfólios e ferramentas feitas para a sua rotina.</p></div>
-</section>
-
+<section id="servicos" class="w"><h2>O que você quer fazer?</h2><ul class="mn2"><li><a href="#construir"><b>Construir</b><span>Projeto completo, do desenho às pranchas da obra</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a></li><li><a href="#reformar"><b>Reformar</b><span>Como está, o que muda e como vai ficar</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a></li><li><a href="#regularizar"><b>Regularizar</b><span>Projeto para alvará e legalização na Prefeitura</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a></li><li><a href="#orcar"><b>Orçar uma obra</b><span>Quanto custa e quanto comprar</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a></li><li><a href="#empresa"><b>Organizar a empresa</b><span>Propostas, contratos, processos e site</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a></li></ul></section>
 <style>
 #projetos{padding-top:clamp(24px,4vw,56px)}
 .pj{padding-top:clamp(56px,8vw,120px)}
@@ -127,21 +150,6 @@ dl.f dt{color:#646b87}dl.f dd{margin:0;color:var(--tinta);font-weight:500;text-a
 .sw button[aria-pressed=true]{background:var(--tinta);color:#fff}
 @media(max-width:940px){.p1{grid-template-columns:minmax(0,1fr)}.p1 .d{order:-1}.p1 .t{grid-template-columns:minmax(0,1fr)}.p1 video{max-width:420px;margin-inline:auto}}
 </style>
-<section id="projetos">
-<div class="w"><h2>Projetos recentes</h2></div>
-
-<article class="w pj p1">
-  <video controls playsinline preload="none" poster="img/obra-poster.webp" src="img/obra.mp4" aria-label="Vídeo da obra do alojamento e refeitório"></video>
-  <div class="d">
-    <div class="t">
-      <div><h3>Alojamento e refeitório rural</h3><p>Dois prédios ligados por uma passarela: dormir de um lado, cozinhar e comer do outro. A alvenaria já subiu e o vídeo mostra o desenho encaixando na obra.</p></div>
-      <dl class="f"><div><dt>Área construída</dt><dd>432,83 m²</dd></div><div><dt>Alojamento</dt><dd>4 quartos e 1 suíte</dd></div><div><dt>Refeitório</dt><dd>40 lugares</dd></div><div><dt>Situação</dt><dd>Em obra</dd></div><div><dt>Execução</dt><dd>Valentin Empreendimentos</dd></div></dl>
-    </div>
-    <div class="iso tel" id="iso"><img src="img/alo-aberto.webp" alt="Maquete do alojamento e refeitório sem telhado, mostrando os ambientes" loading="lazy" width="1500" height="1017"><img src="img/alo-telhado.webp" alt="Maquete do alojamento e refeitório com telhado" loading="lazy" width="1500" height="1017"></div>
-    <div style="display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:12px"><div class="sw" role="group" aria-label="Telhado da maquete"><button type="button" aria-pressed="true" data-t="1">Com telhado</button><button type="button" aria-pressed="false" data-t="0">Tirar o telhado</button></div><span class="nota">Maquete do estudo inicial, com 6 dormitórios.</span></div>
-  </div>
-</article>
-
 <style>
 .p2 .fx{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:var(--g);scroll-padding-inline:var(--g)}
 .p2 .fx::-webkit-scrollbar{display:none}
@@ -151,17 +159,6 @@ dl.f dt{color:#646b87}dl.f dd{margin:0;color:var(--tinta);font-weight:500;text-a
 .st button:hover{background:var(--tinta);color:#fff}.st svg{width:22px;fill:none;stroke:currentColor;stroke-width:2}
 @media(max-width:940px){.p2 .b{grid-template-columns:minmax(0,1fr)}}
 </style>
-<article class="pj p2">
-  <div class="fx" id="fx" tabindex="0" aria-label="Imagens da área gourmet">
-    <img src="img/gou1.webp" alt="Área gourmet vista da garagem, com cobertura em L e iluminação embutida" loading="lazy" width="1600" height="900"><img src="img/gou4.webp" alt="Área gourmet integrada ao quintal" loading="lazy" width="1600" height="900"><img src="img/gou2.webp" alt="Mesa de madeira e bancada com churrasqueira" loading="lazy" width="1600" height="900"><img src="img/gou3.webp" alt="Vista da cozinha para a área gourmet" loading="lazy" width="1600" height="900">
-  </div>
-  <div class="w b">
-    <div><h3>Área gourmet e garagem coberta</h3><p style="margin-top:14px">A cobertura em L usa os muros como apoio e deixa um pedaço de quintal aberto no meio. Entregue com 11 pranchas, caderno, memorial de cálculo e lista de materiais.</p></div>
-    <dl class="f"><div><dt>Área coberta</dt><dd>36,91 m²</dd></div><div><dt>Estrutura</dt><dd>Metálica, 464 kg de aço</dd></div><div><dt>Projetos</dt><dd>Arquitetônico e estrutural</dd></div></dl>
-    <div class="st"><button type="button" data-fx="-1" aria-label="Imagem anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-fx="1" aria-label="Próxima imagem"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
-  </div>
-</article>
-
 <style>
 .p3 .c{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,72px);align-items:end}
 .p3 .c p{margin-top:14px}
@@ -181,34 +178,6 @@ dl.f dt{color:#646b87}dl.f dd{margin:0;color:var(--tinta);font-weight:500;text-a
 .vis span{display:block;color:var(--tinta);font-weight:500;font-size:20px;margin-bottom:8px}
 @media(max-width:760px){.par img{height:auto;max-height:330px}.p3 .c,.vis,.par{grid-template-columns:minmax(0,1fr)}.pl{min-width:640px}.rol{overflow-x:auto;margin-inline:calc(var(--g)*-1);padding-inline:var(--g)}}
 </style>
-<article class="w pj p3">
-  <div class="c"><h3>Reforma de casa térrea</h3><p>No mesmo terreno, as paredes mudam de lugar e a garagem, a sala e o segundo quarto crescem. Toque em um ambiente da planta para entrar nele.</p></div>
-  <div class="rol"><svg class="pl" id="pl" viewBox="160 438 628 126" role="group" aria-label="Planta da casa reformada">
-    <g><rect x="271" y="543" width="367" height="14"/><text x="454" y="553.4">Corredor externo</text></g>
-    <g data-r="sala"><rect x="271" y="447" width="74" height="96"/><rect x="345" y="447" width="77" height="18"/><text x="308" y="497">Sala de estar</text></g>
-    <g data-r="garagem"><rect x="169" y="447" width="102" height="96"/><text x="220" y="497">Garagem</text></g>
-    <g data-r="suite"><rect x="345" y="465" width="77" height="78"/><text x="384" y="506">Suíte</text></g>
-    <g data-r="jantar"><path d="M422 447h82v96h-34v-27h-48z" fill="none"/><rect x="422" y="447" width="82" height="69"/><rect x="470" y="516" width="34" height="27"/><rect x="504" y="495" width="93" height="48"/><text x="463" y="485">Jantar</text><text x="551" y="522">Cozinha</text></g>
-    <g><rect x="422" y="516" width="48" height="27"/><text x="446" y="533">Banho</text></g>
-    <g data-r="quarto"><rect x="504" y="447" width="93" height="48"/><text x="551" y="474">Quarto</text></g>
-    <g data-r="fundos"><rect x="597" y="447" width="41" height="22"/><rect x="597" y="469" width="41" height="74"/><rect x="638" y="447" width="95" height="110"/><rect x="733" y="447" width="45" height="32"/><rect x="733" y="479" width="45" height="78"/><text x="686" y="505">Quintal</text></g>
-  </svg></div>
-  <div class="amb" id="amb" role="group" aria-label="Ambientes"></div>
-  <div class="par"><figure><img id="vi" src="img/ref-geral.webp" alt="" loading="lazy" width="1200" height="900"><figcaption>Modelagem 3D</figcaption></figure><figure><img id="vr" src="img/ren-geral.webp" alt="" loading="lazy" width="1200" height="900"><figcaption>Imagem renderizada</figcaption></figure></div>
-  <div class="vis" aria-live="polite"><div><span id="vn">Casa inteira</span><b id="va">124,27 m²</b></div><p id="vt"></p></div>
-</article>
-
-<style>
-.p4{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,3vw,48px);align-items:start}
-.p4 img{width:100%;object-fit:cover}.p4 article:first-child img{aspect-ratio:7/5}.p4 article:last-child{padding-top:clamp(0px,9vw,150px)}.p4 article:last-child img{aspect-ratio:4/3}
-.p4 h3{margin-top:22px;font-size:clamp(24px,2.3vw,34px)}.p4 p{margin-top:12px}
-@media(max-width:760px){.p4{grid-template-columns:minmax(0,1fr);gap:56px}.p4 article:last-child{padding-top:0}}
-</style>
-<div class="w pj p4">
-  <article><img src="img/sui1.webp" alt="Quintal com pergolado de madeira, gramado e árvore" loading="lazy" width="1400" height="1015"><h3>Suíte acessível e quintal de convívio</h3><p>Ampliação para receber moradores idosos: 26,81 m² novos, banheiro pela NBR 9050 e um cimentado quente trocado por sombra e 70 m² de grama.</p></article>
-  <article><img src="img/cen1.webp" alt="Vista aérea do Centro de Convivência da Pessoa Idosa" loading="lazy" width="1700" height="956"><h3>Centro de convivência da pessoa idosa</h3><p>Projeto acadêmico da equipe TRIENG, no curso de Engenharia Civil do IFMA. São 12 pranchas e uma maquete que abre no celular.</p><p><a class="lk" href="https://valenca-tech.github.io/centro-convivencia-idoso/" target="_blank" rel="noopener">Andar pela maquete 3D</a></p></article>
-</div>
-
 <style>
 .mais{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,88px);align-items:start}
 .mais ul{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--tinta)}
@@ -220,11 +189,7 @@ dl.f dt{color:#646b87}dl.f dd{margin:0;color:var(--tinta);font-weight:500;text-a
 .mais figcaption{margin-top:12px}
 @media(max-width:760px){.mais{grid-template-columns:minmax(0,1fr)}.mais figure{position:static;order:-1}}
 </style>
-<div class="w pj mais">
-  <div><h3>Outros trabalhos</h3><ul id="ml"></ul></div>
-  <figure><img id="mi" src="img/mais-loja.webp" alt="" loading="lazy" width="1100" height="825"><figcaption class="nota" id="mc"></figcaption></figure>
-</div>
-</section>
+<section id="projetos" class="w" style="padding-top:clamp(72px,9vw,140px)"><h2>Projetos recentes</h2><div class="gr"><a href="#gourmet"><figure><img src="img/gou1.webp" alt="" loading="lazy"></figure><b>Área gourmet e garagem<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></b></a><a href="#alojamento"><figure><img src="img/hero-obra.webp" alt="" loading="lazy"></figure><b>Alojamento em obra<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></b></a><a href="#reforma"><figure><img src="img/ren-sala.webp" alt="" loading="lazy"></figure><b>Reforma de casa térrea<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></b></a><a href="#suite"><figure><img src="img/sui1.webp" alt="" loading="lazy"></figure><b>Suíte acessível<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></b></a><a href="#convivencia"><figure><img src="img/cen1.webp" alt="" loading="lazy"></figure><b>Centro de convivência<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></b></a><a href="#outros"><figure><img src="img/mais-loja.webp" alt="" loading="lazy"></figure><b>Mais 11 trabalhos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></b></a></div></section>
 
 <style>
 #entrega{background:var(--lilas);margin-top:var(--sec);padding-block:clamp(64px,8vw,120px);overflow:clip}
@@ -266,19 +231,19 @@ dl.f dt{color:#646b87}dl.f dd{margin:0;color:var(--tinta);font-weight:500;text-a
 .lm input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--roxo);flex:none}
 .lm label:has([type=checkbox]:checked) span{text-decoration:line-through;color:#565b7d}
 .lm .res{margin-top:22px;color:var(--tinta)}.bar{height:8px;background:#fff;margin:14px 0 6px}.bar i{display:block;height:100%;width:0;background:var(--roxo);transition:width .3s}
-.mao{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,88px);align-items:center;margin-top:clamp(64px,8vw,120px)}
+.imp{margin-top:30px;text-align:center;max-width:none}.mao{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,88px);align-items:center;margin-top:clamp(64px,8vw,120px)}
 .mao img{width:100%}
 @media(max-width:940px){.ec,.prs,.lm,.mao{grid-template-columns:minmax(0,1fr)}.prs .zm{order:-1}}
-@media(max-width:600px){.g{display:none}.ab{gap:28px}.ab button{font-size:19px}.liv{width:calc(100% - 8px);margin-right:0}#pn{order:-1;width:100%}}
+@media(max-width:600px){.g{display:none}.ab{gap:28px}.ab button{font-size:19px}.liv{width:calc(100% - 8px);margin-right:0}.cm{gap:12px;margin-top:24px}.cm>.st{display:contents}#ant{order:1}#pn{order:2;min-width:12ch}#pro{order:3}.cm select{order:4;flex:1;min-width:0;width:0}.cm #amp{order:5;padding:0 16px}.cm::after{content:"";order:3;width:100%}}
 dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#e6e3f5}dialog .zm{width:100%;height:100%;aspect-ratio:auto;background:#e6e3f5;touch-action:none}
 </style>
 <section id="entrega"><div class="w">
-  <div class="ec"><h2>Veja como o seu projeto é entregue</h2><p>O caderno explica tudo em linguagem simples, para você. As pranchas trazem as medidas, para a obra. A lista diz o que comprar. Este é um caderno de verdade, sem os dados do cliente: pegue pelo canto e folheie.</p></div>
+  <div class="ec"><h2>Veja como o seu projeto é entregue</h2><p>Um caderno de verdade, sem os dados do cliente. Puxe a página pelo canto e folheie.</p></div>
   <div class="ab" role="tablist" aria-label="O que você recebe"><button role="tab" id="t1" aria-controls="a1" aria-selected="true" type="button">Caderno<span class="g"> do projeto</span></button><button role="tab" id="t2" aria-controls="a2" aria-selected="false" tabindex="-1" type="button">Pranchas<span class="g"> técnicas</span></button><button role="tab" id="t3" aria-controls="a3" aria-selected="false" tabindex="-1" type="button">Lista<span class="g"> de materiais</span></button></div>
 
   <div class="pn" id="a1" role="tabpanel" aria-labelledby="t1">
     <div class="liv" id="liv" tabindex="0" role="group" aria-roledescription="caderno" aria-label="Caderno do projeto. Use as setas do teclado ou arraste para virar a página"></div>
-    <div class="cm"><div class="st"><button type="button" id="ant" aria-label="Página anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="pro" aria-label="Próxima página"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div><span id="pn" aria-live="polite"></span><label class="oc" for="cap">Ir para</label><select id="cap"></select><button class="bt sec" type="button" id="amp">Ampliar página</button></div>
+    <div class="cm"><div class="st"><button type="button" id="ant" aria-label="Página anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="pro" aria-label="Próxima página"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div><span id="pn" aria-live="polite"></span><label class="oc" for="cap">Ir para</label><select id="cap"></select><button class="bt sec" type="button" id="amp">Ampliar</button></div>
   </div>
 
   <div class="pn" id="a2" role="tabpanel" aria-labelledby="t2" hidden>
@@ -292,7 +257,7 @@ dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:no
     </div>
   </div>
 
-  <div class="mao"><img src="img/caderno-mao.webp" alt="Mão segurando um caderno de projeto impresso e encadernado em espiral" loading="lazy" width="1140" height="880"><div><h3>Impresso, encadernado e em arquivo</h3><p style="margin-top:14px">Você recebe o caderno em espiral, as pranchas da obra em envelope e os mesmos arquivos em PDF, para abrir no celular ou mandar para o pedreiro.</p></div></div>
+  <p class="imp"><a class="lk" href="#impresso">Veja o caderno impresso</a></p>
 </div></section>
 
 <style>
@@ -307,34 +272,7 @@ dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:no
 .gd img{width:100%;height:100%;object-fit:cover;object-position:0 0}.gd .g6{grid-column:span 6}.gd .g3{grid-column:span 3;aspect-ratio:4/3}.gd .g2{grid-column:span 2;aspect-ratio:3/3.6}
 @media(max-width:760px){.fm,.em.a,.em.b{grid-template-columns:minmax(0,1fr)}.em.b .gd{order:2}.em>div:not(.gd){position:static}}
 </style>
-<section id="empresas" class="w">
-  <h2>Para empresas que vivem de obra</h2>
-  <div class="fm"><div><h3>Valor fixo por mês</h3><p>Para a rotina: propostas, contratos, orçamentos e documentos feitos conforme a demanda chega, sem orçar cada pedido.</p></div><div><h3>Valor por demanda</h3><p>Para o que tem começo e fim: um site, uma identidade visual, um orçamento de obra, uma ferramenta.</p></div></div>
-  <div class="em a">
-    <div class="gd"><button class="g6" type="button"><img src="img/emp-esteira.webp" alt="Esteira de contratos e processos da Império, com o andamento de cada cliente" loading="lazy" width="1300" height="813"></button><button class="g2" type="button"><img src="img/emp-manual.webp" alt="Manual da marca Império" loading="lazy" width="1200" height="848"></button><button class="g2" type="button"><img src="img/emp-proposta.webp" alt="Capa de proposta comercial da Império" loading="lazy" width="910" height="1287"></button><button class="g2" type="button"><img src="img/emp-cargas.webp" alt="Página de levantamento de cargas elétricas" loading="lazy" width="910" height="1287"></button></div>
-    <div><h3>Império Energia Solar</h3><p style="margin-top:14px">Cada cliente é acompanhado em 11 etapas. Montamos a esteira que mostra onde cada um está e os documentos que saem dela.</p><ul><li>Esteira de contratos e processos</li><li>Proposta comercial e contrato</li><li>Levantamento de cargas elétricas</li><li>Manual da marca e papelaria</li></ul></div>
-  </div>
-  <div class="em b">
-    <div><h3>Valentin Empreendimentos</h3><p style="margin-top:14px">Construtora com obras urbanas, rurais e rodoviárias. O material vai do site que apresenta a empresa à ficha que o encarregado usa no canteiro.</p><ul><li>Site e página no Google</li><li>Orçamento e composição de custo</li><li>Quantitativo por etapa</li><li>Fichas de traço e de produção</li></ul></div>
-    <div class="gd"><button class="g6" type="button"><img src="img/emp-site.webp" alt="Página inicial do site da Valentin Empreendimentos" loading="lazy" width="1300" height="813"></button><button class="g3" type="button"><img src="img/emp-esquema.webp" alt="Esquema de serviços com fotos, planta e quantidades" loading="lazy" width="1300" height="920"></button><button class="g3" type="button"><img src="img/emp-traco.webp" alt="Ficha de traço do concreto por betonada" loading="lazy" width="1300" height="919"></button></div>
-  </div>
-</section>
-
-<style>
-#como{padding-block:var(--sec) 0}
-.ps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin:clamp(32px,4vw,56px) 0 0;padding:0;list-style:none}
-.ps li{border-top:3px solid var(--tinta);padding-top:18px}.ps b{display:block;color:var(--tinta);font-weight:600;font-size:22px;letter-spacing:-.02em;margin-bottom:6px}
-.fq{margin-top:clamp(48px,6vw,88px);border-top:1px solid var(--linha)}
-.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 0;color:var(--tinta);font-weight:500;font-size:clamp(18px,1.5vw,22px)}
-.fq summary::-webkit-details-marker{display:none}.fq summary::after{content:"+";font-weight:400;font-size:28px;line-height:1}.fq [open] summary::after{content:"−"}
-.fq details{border-bottom:1px solid var(--linha)}.fq p{padding-bottom:22px}
-@media(max-width:940px){.ps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:500px){.ps{grid-template-columns:minmax(0,1fr);gap:24px}}
-</style>
-<section id="como" class="w">
-  <h2>Da conversa à entrega</h2>
-  <ol class="ps"><li><b>Conversa</b>Você conta o que precisa pelo WhatsApp e manda o que já tem: foto, medida, croqui ou áudio.</li><li><b>Proposta</b>Você recebe por escrito o que será feito, o prazo e o valor.</li><li><b>Projeto</b>Você acompanha e aprova cada etapa.</li><li><b>Entrega</b>Caderno, pranchas e arquivos, com explicação de como usar na obra.</li></ol>
-  <div class="fq"><details><summary>Atende a distância?</summary><p>Sim. Todo o atendimento pode ser feito on-line, de qualquer cidade.</p></details><details><summary>Preciso já ter medidas ou planta antiga?</summary><p>Ajuda, mas não é obrigatório. Na primeira conversa definimos o que falta levantar.</p></details><details><summary>Minha empresa é pequena. Vale a pena?</summary><p>Vale. O serviço é montado para o tamanho e a rotina da sua empresa.</p></details><details><summary>Como é o pagamento?</summary><p>É combinado na proposta. O mais comum é metade no início e metade na entrega.</p></details></div>
-</section>
+<section id="empresas" class="w"><h2>Para empresas</h2><div class="gr d2"><a href="#imperio"><figure><img src="img/emp-esteira.webp" alt="" loading="lazy"></figure><b>Império Energia Solar<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></b></a><a href="#valentin"><figure><img src="img/emp-site.webp" alt="" loading="lazy"></figure><b>Valentin Empreendimentos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></b></a></div><p style="margin-top:28px"><a class="lk" href="#empresa">O que fazemos e como contratar</a></p></section>
 
 <style>
 #quem{padding-block:var(--sec)}
@@ -343,14 +281,27 @@ dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:no
 .qm .bio{font-size:clamp(19px,1.7vw,25px);line-height:1.5;color:var(--tinta);margin:20px 0 32px}
 .qm dl.f dt{flex:none;width:8.5em}.qm dl.f div{justify-content:flex-start}.qm dl.f dd{text-align:left;font-weight:400;color:var(--texto)}.qm dl.f dd b{font-weight:500;color:var(--tinta);display:block}
 .qm dd p+p{margin-top:12px}.rd{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:24px}
-@media(max-width:760px){.qm{grid-template-columns:minmax(0,1fr)}.qm>img{max-width:420px}.qm dl.f div{flex-direction:column;gap:2px}}
+.cv{margin-top:0}.dv{padding-bottom:20px}.dv p{padding:0}.dv p+p{margin-top:12px}.dv b{display:block;font-weight:500;color:var(--tinta)}
+@media(max-width:760px){.qm{grid-template-columns:minmax(0,1fr)}.qm>img{width:132px;aspect-ratio:1}.qm{gap:20px}.qm .bio{margin:14px 0 24px}.qm dl.f div{flex-direction:column;gap:2px}}
 </style>
 <section id="quem" class="w"><div class="qm">
   <img src="img/guilherme.webp" alt="Guilherme Valença" loading="lazy" width="821" height="1026">
   <div><h2>Guilherme Valença</h2><p class="bio">Técnico em Edificações, estudante de Engenharia Civil e fundador da VALENÇA. Você fala direto com quem faz o projeto.</p>
-  <dl class="f"><div><dt>Desde 2025</dt><dd><b>Valentin Empreendimentos</b>Orçamentos, cronogramas, medições e processos</dd></div><div><dt>Liderança</dt><dd><p><b>Enactus IFMA Imperatriz</b>Diretor de Captação de Recursos</p><p><b>Projeto FÊRA</b>Líder do projeto de produtos orgânicos da Enactus</p><p><b>Concretta Jr.</b>Diretor executivo da empresa júnior de Engenharia Civil</p></dd></div><div><dt>2025 a 2026</dt><dd><b>Padaria Pão da Hora</b>Financeiro, compras, comercial e RH</dd></div><div><dt>Formação</dt><dd><b>IFMA Campus Imperatriz</b>Engenharia Civil (2025 a 2029) e Técnico em Edificações (2022 a 2024)</dd></div><div><dt>Pesquisa</dt><dd><p><b>Soja, poder e desigualdade no sul do Maranhão</b>Bolsista PIBIC, FAPEMA, 2025 a 2026. Apresentado no XV CONNEPI, em Fortaleza</p><p><b>Vigas de aço por elementos finitos</b>Coautor de artigo na Revista Tópicos, 2026</p><p><b>Tijolos ecológicos de adobe</b>Bolsista PIBITI, FAPEMA, 2023 a 2024, com matérias-primas da Terra Indígena Krikati</p><p><b>Tintas ecológicas</b>Pesquisador voluntário, PIBIC Ensino Médio, 2023 a 2024</p><p><b>Liga Acadêmica de Estruturas (LAEST)</b>Bolsista desde 2026</p></dd></div><div><dt>Prêmio</dt><dd><p><b>Melhor Trabalho SETED 2023</b>Semana Técnica de Edificações, IFMA Campus Imperatriz</p></dd></div></dl>
+  <div class="fq cv"><details name="cv"><summary>Experiência</summary><div class="dv"><p><b>Valentin Empreendimentos</b>Orçamentos, cronogramas, medições e processos</p><p><b>Padaria Pão da Hora</b>Financeiro, compras, comercial e RH, de 2025 a 2026</p></div></details><details name="cv"><summary>Liderança</summary><div class="dv"><p><b>Enactus IFMA Imperatriz</b>Diretor de Captação de Recursos</p><p><b>Projeto FÊRA</b>Líder do projeto de produtos orgânicos da Enactus</p><p><b>Concretta Jr.</b>Diretor executivo da empresa júnior de Engenharia Civil</p></div></details><details name="cv"><summary>Pesquisa e prêmio</summary><div class="dv"><p><b>Soja, poder e desigualdade no sul do Maranhão</b>Bolsista PIBIC, FAPEMA, 2025 a 2026. Apresentado no XV CONNEPI, em Fortaleza</p><p><b>Vigas de aço por elementos finitos</b>Coautor de artigo na Revista Tópicos, 2026</p><p><b>Tijolos ecológicos de adobe</b>Bolsista PIBITI, FAPEMA, 2023 a 2024, com matérias-primas da Terra Indígena Krikati</p><p><b>Tintas ecológicas</b>Pesquisador voluntário, PIBIC Ensino Médio, 2023 a 2024</p><p><b>Liga Acadêmica de Estruturas (LAEST)</b>Bolsista desde 2026</p><p><b>Melhor Trabalho SETED 2023</b>Semana Técnica de Edificações, IFMA Campus Imperatriz</p></div></details><details name="cv"><summary>Formação</summary><div class="dv"><p><b>IFMA Campus Imperatriz</b>Engenharia Civil (2025 a 2029) e Técnico em Edificações (2022 a 2024)</p></div></details></div>
   <div class="rd"><a class="lk" href="https://www.linkedin.com/in/guilherme-valen%C3%A7a-9a8b5b345" target="_blank" rel="noopener">LinkedIn</a><a class="lk" href="http://lattes.cnpq.br/6149662945874865" target="_blank" rel="noopener">Currículo Lattes</a><a class="lk" href="https://instagram.com/gui__valenca" target="_blank" rel="noopener">Instagram</a></div></div>
 </div></section>
+
+<style>
+#duvidas{padding-block:0 var(--sec)}
+.ps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin:clamp(32px,4vw,56px) 0 0;padding:0;list-style:none}
+.ps li{border-top:3px solid var(--tinta);padding-top:18px}.ps b{display:block;color:var(--tinta);font-weight:600;font-size:22px;letter-spacing:-.02em;margin-bottom:6px}
+.fq{margin-top:clamp(48px,6vw,88px);border-top:1px solid var(--linha)}
+.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 0;color:var(--tinta);font-weight:500;font-size:clamp(18px,1.5vw,22px)}
+.fq summary::-webkit-details-marker{display:none}.fq summary::after{content:"+";font-weight:400;font-size:28px;line-height:1}.fq [open] summary::after{content:"−"}
+.fq details{border-bottom:1px solid var(--linha)}.fq p{padding-bottom:22px}
+@media(max-width:940px){.ps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:500px){.ps{grid-template-columns:minmax(0,1fr);gap:24px}}
+.fq{margin-top:clamp(20px,3vw,40px)}.et{margin:0;padding:0 0 22px 1.3em}.et li{padding:5px 0}.et b{font-weight:500;color:var(--tinta)}</style>
+<section id="duvidas" class="w"><h2>Dúvidas</h2><div class="fq"><details name="dv"><summary>Como funciona, da conversa à entrega</summary><ol class="et"><li><b>Conversa.</b> Você conta o que precisa pelo WhatsApp e manda o que já tem: foto, medida, croqui ou áudio.</li><li><b>Proposta.</b> Você recebe por escrito o que será feito, o prazo e o valor.</li><li><b>Projeto.</b> Você acompanha e aprova cada etapa.</li><li><b>Entrega.</b> Caderno, pranchas e arquivos, com explicação de como usar na obra.</li></ol></details><details name="dv"><summary>Atende a distância?</summary><p>Sim. Todo o atendimento pode ser feito on-line, de qualquer cidade.</p></details><details name="dv"><summary>Preciso já ter medidas ou planta antiga?</summary><p>Ajuda, mas não é obrigatório. Na primeira conversa definimos o que falta levantar.</p></details><details name="dv"><summary>Minha empresa é pequena. Vale a pena?</summary><p>Vale. O serviço é montado para o tamanho e a rotina da sua empresa.</p></details><details name="dv"><summary>Como é o pagamento?</summary><p>É combinado na proposta. O mais comum é metade no início e metade na entrega.</p></details></div></section>
 
 <style>
 #contato{background:var(--tinta);color:#c9cde4;padding-block:clamp(64px,8vw,120px) 40px}
@@ -369,7 +320,7 @@ footer img{height:36px;width:auto}
 @media(max-width:940px){.ct{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="contato"><div class="w">
-  <h2>O que você precisa?</h2>
+  <h2>Peça seu orçamento</h2>
   <div class="ct">
     <form id="fo"><fieldset class="op" id="op"><legend class="oc">Tipo de serviço</legend></fieldset>
       <label class="cd" for="cid">Em qual cidade?<input id="cid" name="cidade" autocomplete="address-level2" placeholder="Opcional"></label>
@@ -380,8 +331,68 @@ footer img{height:36px;width:auto}
 </div></section>
 </main>
 
+<dialog class="jn" id="construir" aria-label="Construir"><div class="bj"><span>Construir</span><button type="button" data-x>Fechar</button></div><div class="cj"><div class="w sv"><h3>Construir</h3><p class="ab1">O projeto completo da sua obra, com o que você precisa para decidir e o que o pedreiro precisa para executar.</p><h4>Você recebe</h4><ul><li>Projeto arquitetônico com imagens 3D</li><li>Estrutural, elétrico, hidrossanitário e SPDA, conforme a obra pedir</li><li>Caderno explicado em linguagem simples</li><li>Pranchas técnicas impressas e em PDF</li></ul><h4>Veja um exemplo</h4><p class="exs"><a class="lk" href="#gourmet">Área gourmet e garagem</a><a class="lk" href="#alojamento">Alojamento rural</a></p></div><p class="w fimj"><a class="bt" data-m="um projeto para construir" href="https://wa.me/5599982663558" target="_blank" rel="noopener">Falar sobre isso no WhatsApp</a></p></div></dialog>
+<dialog class="jn" id="reformar" aria-label="Reformar"><div class="bj"><span>Reformar</span><button type="button" data-x>Fechar</button></div><div class="cj"><div class="w sv"><h3>Reformar</h3><p class="ab1">Você vê a casa como está, o que muda e como vai ficar, antes de quebrar qualquer parede.</p><h4>Você recebe</h4><ul><li>Planta da casa como ela está hoje</li><li>O que sai e o que entra</li><li>Planta final com os móveis e imagens 3D</li><li>Lista de materiais separada por etapa</li></ul><h4>Veja um exemplo</h4><p class="exs"><a class="lk" href="#reforma">Reforma de casa térrea</a><a class="lk" href="#suite">Suíte acessível</a></p></div><p class="w fimj"><a class="bt" data-m="um projeto de reforma" href="https://wa.me/5599982663558" target="_blank" rel="noopener">Falar sobre isso no WhatsApp</a></p></div></dialog>
+<dialog class="jn" id="regularizar" aria-label="Regularizar"><div class="bj"><span>Regularizar</span><button type="button" data-x>Fechar</button></div><div class="cj"><div class="w sv"><h3>Regularizar</h3><p class="ab1">O projeto no padrão que a Prefeitura pede, para alvará e legalização do imóvel.</p><h4>Você recebe</h4><ul><li>Plantas, cortes e fachadas</li><li>Quadro de áreas</li><li>Definição, já na primeira conversa, do que falta levantar</li></ul><h4>Veja um exemplo</h4><p class="exs"><a class="lk" href="#outros">Outros trabalhos</a></p></div><p class="w fimj"><a class="bt" data-m="regularizar um imóvel" href="https://wa.me/5599982663558" target="_blank" rel="noopener">Falar sobre isso no WhatsApp</a></p></div></dialog>
+<dialog class="jn" id="orcar" aria-label="Orçar uma obra"><div class="bj"><span>Orçar uma obra</span><button type="button" data-x>Fechar</button></div><div class="cj"><div class="w sv"><h3>Orçar uma obra</h3><p class="ab1">Quanto custa, quanto comprar e em que ordem, antes de a obra começar.</p><h4>Você recebe</h4><ul><li>Quantitativo de materiais por etapa, com as perdas somadas</li><li>Orçamento da obra</li><li>Cronograma</li><li>Opções de acabamento para comparar</li></ul><h4>Veja um exemplo</h4><p class="exs"><a class="lk" href="#lista">Lista de materiais</a></p></div><p class="w fimj"><a class="bt" data-m="o orçamento de uma obra" href="https://wa.me/5599982663558" target="_blank" rel="noopener">Falar sobre isso no WhatsApp</a></p></div></dialog>
+<dialog class="jn" id="empresa" aria-label="Organizar a empresa"><div class="bj"><span>Organizar a empresa</span><button type="button" data-x>Fechar</button></div><div class="cj"><div class="w sv"><h3>Organizar a empresa</h3><p class="ab1">Documentos, processos e apresentação para empresas que vivem de obra.</p><h4>O que fazemos</h4><ul><li>Proposta comercial e contratos</li><li>Processos e organização de documentos</li><li>Identidade visual, site e portfólio</li><li>Ferramentas feitas para a sua rotina</li></ul><h4>Como contratar</h4><ul><li><b>Valor fixo por mês.</b> Para a rotina, sem orçar cada pedido.</li><li><b>Valor por demanda.</b> Para o que tem começo e fim, como um site ou um orçamento.</li></ul><h4>Veja um exemplo</h4><p class="exs"><a class="lk" href="#imperio">Império Energia Solar</a><a class="lk" href="#valentin">Valentin Empreendimentos</a></p></div><p class="w fimj"><a class="bt" data-m="organizar os processos e documentos da minha empresa" href="https://wa.me/5599982663558" target="_blank" rel="noopener">Falar sobre isso no WhatsApp</a></p></div></dialog>
+<dialog class="jn" id="gourmet" aria-label="Área gourmet e garagem"><div class="bj"><span>Área gourmet e garagem</span><button type="button" data-x>Fechar</button></div><div class="cj"><article class="pj p2">
+  <div class="fx" id="fx" tabindex="0" aria-label="Imagens da área gourmet">
+    <img src="img/gou1.webp" alt="Área gourmet vista da garagem, com cobertura em L e iluminação embutida" loading="lazy" width="1600" height="900"><img src="img/gou4.webp" alt="Área gourmet integrada ao quintal" loading="lazy" width="1600" height="900"><img src="img/gou2.webp" alt="Mesa de madeira e bancada com churrasqueira" loading="lazy" width="1600" height="900"><img src="img/gou3.webp" alt="Vista da cozinha para a área gourmet" loading="lazy" width="1600" height="900">
+  </div>
+  <div class="w b">
+    <div><h3>Área gourmet e garagem coberta</h3><p style="margin-top:14px">A cobertura em L usa os muros como apoio e deixa um pedaço de quintal aberto no meio. Entregue com 11 pranchas, caderno, memorial de cálculo e lista de materiais.</p></div>
+    <dl class="f"><div><dt>Área coberta</dt><dd>36,91 m²</dd></div><div><dt>Estrutura</dt><dd>Metálica, 464 kg de aço</dd></div><div><dt>Projetos</dt><dd>Arquitetônico e estrutural</dd></div></dl>
+    <div class="st"><button type="button" data-fx="-1" aria-label="Imagem anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-fx="1" aria-label="Próxima imagem"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
+</article><p class="w fimj"><a class="bt" data-m="um projeto parecido com a área gourmet" href="https://wa.me/5599982663558" target="_blank" rel="noopener">Quero algo assim</a></p></div></dialog>
+<dialog class="jn" id="alojamento" aria-label="Alojamento e refeitório"><div class="bj"><span>Alojamento e refeitório</span><button type="button" data-x>Fechar</button></div><div class="cj"><article class="w pj p1">
+  <video controls playsinline preload="none" poster="img/obra-poster.webp" src="img/obra.mp4" aria-label="Vídeo da obra do alojamento e refeitório"></video>
+  <div class="d">
+    <div class="t">
+      <div><h3>Alojamento e refeitório rural</h3><p>Dois prédios ligados por uma passarela: dormir de um lado, cozinhar e comer do outro. A alvenaria já subiu e o vídeo mostra o desenho encaixando na obra.</p></div>
+      <dl class="f"><div><dt>Área construída</dt><dd>432,83 m²</dd></div><div><dt>Alojamento</dt><dd>4 quartos e 1 suíte</dd></div><div><dt>Refeitório</dt><dd>40 lugares</dd></div><div><dt>Situação</dt><dd>Em obra</dd></div><div><dt>Execução</dt><dd>Valentin Empreendimentos</dd></div></dl>
+    </div>
+    <div class="iso tel" id="iso"><img src="img/alo-aberto.webp" alt="Maquete do alojamento e refeitório sem telhado, mostrando os ambientes" loading="lazy" width="1500" height="1017"><img src="img/alo-telhado.webp" alt="Maquete do alojamento e refeitório com telhado" loading="lazy" width="1500" height="1017"></div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:12px"><div class="sw" role="group" aria-label="Telhado da maquete"><button type="button" aria-pressed="true" data-t="1">Com telhado</button><button type="button" aria-pressed="false" data-t="0">Tirar o telhado</button></div><span class="nota">Maquete do estudo inicial, com 6 dormitórios.</span></div>
+  </div>
+</article><p class="w fimj"><a class="bt" data-m="um projeto parecido com o alojamento rural" href="https://wa.me/5599982663558" target="_blank" rel="noopener">Quero algo assim</a></p></div></dialog>
+<dialog class="jn" id="reforma" aria-label="Reforma de casa térrea"><div class="bj"><span>Reforma de casa térrea</span><button type="button" data-x>Fechar</button></div><div class="cj"><article class="w pj p3">
+  <div class="c"><h3>Reforma de casa térrea</h3><p>No mesmo terreno, as paredes mudam de lugar e a garagem, a sala e o segundo quarto crescem. Toque em um ambiente da planta para entrar nele.</p></div>
+  <div class="rol"><svg class="pl" id="pl" viewBox="160 438 628 126" role="group" aria-label="Planta da casa reformada">
+    <g><rect x="271" y="543" width="367" height="14"/><text x="454" y="553.4">Corredor externo</text></g>
+    <g data-r="sala"><rect x="271" y="447" width="74" height="96"/><rect x="345" y="447" width="77" height="18"/><text x="308" y="497">Sala de estar</text></g>
+    <g data-r="garagem"><rect x="169" y="447" width="102" height="96"/><text x="220" y="497">Garagem</text></g>
+    <g data-r="suite"><rect x="345" y="465" width="77" height="78"/><text x="384" y="506">Suíte</text></g>
+    <g data-r="jantar"><path d="M422 447h82v96h-34v-27h-48z" fill="none"/><rect x="422" y="447" width="82" height="69"/><rect x="470" y="516" width="34" height="27"/><rect x="504" y="495" width="93" height="48"/><text x="463" y="485">Jantar</text><text x="551" y="522">Cozinha</text></g>
+    <g><rect x="422" y="516" width="48" height="27"/><text x="446" y="533">Banho</text></g>
+    <g data-r="quarto"><rect x="504" y="447" width="93" height="48"/><text x="551" y="474">Quarto</text></g>
+    <g data-r="fundos"><rect x="597" y="447" width="41" height="22"/><rect x="597" y="469" width="41" height="74"/><rect x="638" y="447" width="95" height="110"/><rect x="733" y="447" width="45" height="32"/><rect x="733" y="479" width="45" height="78"/><text x="686" y="505">Quintal</text></g>
+  </svg></div>
+  <div class="amb" id="amb" role="group" aria-label="Ambientes"></div>
+  <div class="par"><figure><img id="vi" src="img/ref-geral.webp" alt="" loading="lazy" width="1200" height="900"><figcaption>Modelagem 3D</figcaption></figure><figure><img id="vr" src="img/ren-geral.webp" alt="" loading="lazy" width="1200" height="900"><figcaption>Imagem renderizada</figcaption></figure></div>
+  <div class="vis" aria-live="polite"><div><span id="vn">Casa inteira</span><b id="va">124,27 m²</b></div><p id="vt"></p></div>
+</article><p class="w fimj"><a class="bt" data-m="um projeto de reforma" href="https://wa.me/5599982663558" target="_blank" rel="noopener">Quero algo assim</a></p></div></dialog>
+<dialog class="jn" id="suite" aria-label="Suíte acessível"><div class="bj"><span>Suíte acessível</span><button type="button" data-x>Fechar</button></div><div class="cj"><div class="w sm"><img src="img/sui1.webp" alt="Quintal com pergolado de madeira, gramado e árvore" loading="lazy" width="1400" height="1015"><div><h3>Suíte acessível e quintal de convívio</h3><p>Ampliação para receber moradores idosos. O banheiro segue a NBR 9050 e um cimentado quente deu lugar a sombra e grama.</p><dl class="f"><div><dt>Área nova</dt><dd>26,81 m²</dd></div><div><dt>Gramado</dt><dd>70 m²</dd></div></dl></div></div><p class="w fimj"><a class="bt" data-m="um projeto de suíte acessível" href="https://wa.me/5599982663558" target="_blank" rel="noopener">Quero algo assim</a></p></div></dialog>
+<dialog class="jn" id="convivencia" aria-label="Centro de convivência"><div class="bj"><span>Centro de convivência</span><button type="button" data-x>Fechar</button></div><div class="cj"><div class="w sm"><img src="img/cen1.webp" alt="Vista aérea do Centro de Convivência da Pessoa Idosa" loading="lazy" width="1700" height="956"><div><h3>Centro de convivência da pessoa idosa</h3><p>Projeto acadêmico da equipe TRIENG, no curso de Engenharia Civil do IFMA.</p><dl class="f"><div><dt>Pranchas</dt><dd>12</dd></div><div><dt>Maquete</dt><dd>Abre no celular</dd></div></dl><p style="margin-top:22px"><a class="bt" href="https://valenca-tech.github.io/centro-convivencia-idoso/" target="_blank" rel="noopener">Andar pela maquete 3D</a></p></div></div></div></dialog>
+<dialog class="jn" id="outros" aria-label="Outros trabalhos"><div class="bj"><span>Outros trabalhos</span><button type="button" data-x>Fechar</button></div><div class="cj"><div class="w pj mais">
+  <div><h3>Outros trabalhos</h3><ul id="ml"></ul></div>
+  <figure><img id="mi" src="img/mais-loja.webp" alt="" loading="lazy" width="1100" height="825"><figcaption class="nota" id="mc"></figcaption></figure>
+</div><p class="w fimj"><a class="bt" data-m="um projeto" href="https://wa.me/5599982663558" target="_blank" rel="noopener">Quero algo assim</a></p></div></dialog>
+<dialog class="jn" id="imperio" aria-label="Império Energia Solar"><div class="bj"><span>Império Energia Solar</span><button type="button" data-x>Fechar</button></div><div class="cj"><div class="w"><div class="em a">
+    <div class="gd"><button class="g6" type="button"><img src="img/emp-esteira.webp" alt="Esteira de contratos e processos da Império, com o andamento de cada cliente" loading="lazy" width="1300" height="813"></button><button class="g2" type="button"><img src="img/emp-manual.webp" alt="Manual da marca Império" loading="lazy" width="1200" height="848"></button><button class="g2" type="button"><img src="img/emp-proposta.webp" alt="Capa de proposta comercial da Império" loading="lazy" width="910" height="1287"></button><button class="g2" type="button"><img src="img/emp-cargas.webp" alt="Página de levantamento de cargas elétricas" loading="lazy" width="910" height="1287"></button></div>
+    <div><h3>Império Energia Solar</h3><p style="margin-top:14px">Cada cliente é acompanhado em 11 etapas. Montamos a esteira que mostra onde cada um está e os documentos que saem dela.</p><ul><li>Esteira de contratos e processos</li><li>Proposta comercial e contrato</li><li>Levantamento de cargas elétricas</li><li>Manual da marca e papelaria</li></ul></div>
+  </div></div><p class="w fimj"><a class="bt" data-m="organizar os processos e documentos da minha empresa" href="https://wa.me/5599982663558" target="_blank" rel="noopener">Quero isso na minha empresa</a></p></div></dialog>
+<dialog class="jn" id="valentin" aria-label="Valentin Empreendimentos"><div class="bj"><span>Valentin Empreendimentos</span><button type="button" data-x>Fechar</button></div><div class="cj"><div class="w"><div class="em b">
+    <div><h3>Valentin Empreendimentos</h3><p style="margin-top:14px">Construtora com obras urbanas, rurais e rodoviárias. O material vai do site que apresenta a empresa à ficha que o encarregado usa no canteiro.</p><ul><li>Site e página no Google</li><li>Orçamento e composição de custo</li><li>Quantitativo por etapa</li><li>Fichas de traço e de produção</li></ul></div>
+    <div class="gd"><button class="g6" type="button"><img src="img/emp-site.webp" alt="Página inicial do site da Valentin Empreendimentos" loading="lazy" width="1300" height="813"></button><button class="g3" type="button"><img src="img/emp-esquema.webp" alt="Esquema de serviços com fotos, planta e quantidades" loading="lazy" width="1300" height="920"></button><button class="g3" type="button"><img src="img/emp-traco.webp" alt="Ficha de traço do concreto por betonada" loading="lazy" width="1300" height="919"></button></div>
+  </div></div><p class="w fimj"><a class="bt" data-m="organizar os processos e documentos da minha empresa" href="https://wa.me/5599982663558" target="_blank" rel="noopener">Quero isso na minha empresa</a></p></div></dialog>
+<dialog class="jn" id="impresso" aria-label="Como chega na sua mão"><div class="bj"><span>Como chega na sua mão</span><button type="button" data-x>Fechar</button></div><div class="cj"><div class="w"><div class="mao sm"><img src="img/caderno-mao.webp" alt="Mão segurando um caderno de projeto impresso e encadernado em espiral" loading="lazy" width="1140" height="880"><div><h3>Impresso, encadernado e em arquivo</h3><p style="margin-top:14px">Você recebe o caderno em espiral, as pranchas da obra em envelope e os mesmos arquivos em PDF, para abrir no celular ou mandar para o pedreiro.</p></div></div>
+</div></div></dialog>
+
+
 <dialog id="dg" aria-label="Imagem ampliada"><div class="zm" id="dz"><img alt="" draggable="false"><div class="zb"><button type="button" aria-label="Afastar">−</button><button type="button" aria-label="Aproximar">+</button><button type="button" id="dx" aria-label="Fechar">×</button></div></div></dialog>
 
-<script src="site.js"></script>
+<script src="site.js?v=2"></script>
 </body>
 </html>

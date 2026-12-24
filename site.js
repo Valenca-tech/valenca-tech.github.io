@@ -11,7 +11,7 @@ nav.onclick = () => menu(false);
 const olho = new IntersectionObserver(es => es.forEach(e => {
   const a = $(`#nav a[href="#${e.target.id}"]`); if (a) a.classList.toggle('on', e.isIntersecting);
 }), { rootMargin: '-45% 0px -50%' });
-['projetos', 'entrega', 'empresas', 'quem'].forEach(i => olho.observe($('#' + i)));
+['servicos', 'projetos', 'entrega', 'empresas', 'quem'].forEach(i => olho.observe($('#' + i)));
 
 /* desenho x obra */
 const cmp = $('#cmp'), rg = $('input', cmp); let tocou = false;
@@ -110,8 +110,30 @@ const pran = p => { zm.abre(`img/${p[0]}.webp`, `Prancha: ${p[1]}. ${p[2]}`); $$
 PR.forEach(p => { const b = document.createElement('button'), n = document.createElement('b'); b.type = 'button'; b.dataset.p = p[0]; n.textContent = p[1]; b.append(n, p[2]); b.onclick = () => pran(p); pls.append(b); });
 pran(PR[0]);
 const dg = $('#dg'), dz = lupa($('#dz'));
-const amplia = (src, alt) => { dg.showModal(); dz.abre(src, alt); };
-$('#dx').onclick = () => dg.close();
+const poeEstado = (s, u) => { try { history.pushState(s, '', u); return true; } catch { return false; } };
+const volta = f => { if (history.state && history.state.jan) { try { return history.back(); } catch {} } f(); };
+const amplia = (src, alt) => { dg.showModal(); dz.abre(src, alt); poeEstado({ jan: 'img' }); };
+$('#dx').onclick = () => volta(() => dg.close());
+dg.addEventListener('cancel', e => { e.preventDefault(); volta(() => dg.close()); });
+
+/* janelas: cada assunto abre por cima da pagina; o voltar do celular fecha */
+const jans = $$('dialog.jn'), fechaJ = () => jans.forEach(j => { if (!j.open) return; $$('video', j).forEach(v => v.pause()); j.close(); });
+const mostraJ = j => { fechaJ(); j.showModal(); j.scrollTop = 0; $('.fx', j)?.scrollTo(0, 0); };
+const listaMat = () => { aba($('#t3')); $('.ab').scrollIntoView({ block: 'start', behavior: calmo ? 'auto' : 'smooth' }); };
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]'); if (!a) return; const id = a.getAttribute('href').slice(1), j = jans.find(x => x.id === id);
+  if (j) { e.preventDefault(); const dentro = jans.some(x => x.open); mostraJ(j); try { history[dentro ? 'replaceState' : 'pushState']({ jan: id }, '', '#' + id); } catch {} }
+  else if (id === 'lista') { e.preventDefault(); fechaJ(); try { history.replaceState(null, '', '#entrega'); } catch {} listaMat(); }
+});
+jans.forEach(j => {
+  const f = () => volta(fechaJ);
+  $('[data-x]', j).onclick = f; j.addEventListener('cancel', e => { if (e.target !== j) return; e.preventDefault(); f(); });
+  j.addEventListener('pointerdown', e => { if (e.target !== j) return; const r = j.getBoundingClientRect(); if (e.clientY < r.top || e.clientX < r.left || e.clientX > r.right || e.clientY > r.bottom) f(); });
+});
+addEventListener('popstate', () => { if (dg.open) return dg.close(); const j = jans.find(x => '#' + x.id === location.hash); if (j) { if (!j.open) mostraJ(j); } else fechaJ(); });
+{ const j = jans.find(x => '#' + x.id === location.hash); if (j) { try { history.replaceState(null, '', location.pathname); } catch {} mostraJ(j); poeEstado({ jan: j.id }, '#' + j.id); } }
+const fala = x => ('Olá, Guilherme! Vi o site da VALENÇA e preciso de ' + x + '.').replace('preciso de regularizar', 'preciso regularizar').replace('preciso de organizar', 'preciso organizar').replace('preciso de o ', 'preciso do ');
+$$('[data-m]').forEach(a => a.href = 'https://wa.me/5599982663558?text=' + encodeURIComponent(fala(a.dataset.m)));
 $$('.gd button').forEach(b => b.onclick = () => { const i = $('img', b); amplia(i.getAttribute('src'), i.alt); });
 
 /* caderno */
